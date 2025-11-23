@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Steve Jobs | The Visionary</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Steve Jobs</div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="biography.html">Biography</a></li>
+            <li><a href="products.html">Innovations</a></li>
+            <li><a href="philosophy.html">Philosophy</a></li>
+            <li><a href="book.html">The Book</a></li>
+            <li><a href="citations.html">Sources</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <canvas id="hero-canvas"></canvas>
+        <div class="hero-content">
+            <h1 class="fade-in-up">Steve Jobs</h1>
+            <p class="subtitle fade-in-up delay-1">1955 – 2011</p>
+        </div>
+        <div class="scroll-indicator fade-in-up delay-2">
+            <span>Scroll</span>
+        </div>
+    </header>
+
+    <section id="intro" class="content-section">
+        <div class="container">
+            <h2 class="section-title reveal">Intersection of Technology & Liberal Arts</h2>
+            <p class="text-content reveal">
+                Steve Jobs wasn't just a tech genius. He was an artist who used technology as his canvas. 
+                Inspired by Walter Isaacson's biography, this page celebrates the man who wanted to put a "ding in the universe."
+                His philosophy was simple: Focus. Simplicity. Perfection.
+            </p>
+        </div>
+    </section>
+
+    <section id="early-life" class="split-section">
+        <div class="image-half reveal-left" style="background-image: url('wozniakavif-modified.png');">
+            <!-- Placeholder for Garage/Early Computer image -->
+        </div>
+        <div class="text-half reveal-right">
+            <h3>The Garage</h3>
+            <p>
+                It started in Los Altos. A partnership between Wozniak's clever engineering and Jobs vision. 
+                While Wozniak saw a circuit board, Jobs saw a personal computer for the masses. 
+                The Apple I was them testing the waters, but the Apple II was where they showed their true potential. It's accessible design and mass-market appeal turned computing from a hobbyist's project into a mainstream product, changing how people worked and played.
+            </p>
+        </div>
+    </section>
+
+        <section class="quote-section" style="position: relative; overflow: hidden;">
+            <!-- Background Image with Blur and Vignette -->
+            <div style="
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('https://www.reed.edu/assets-main/images/feature-panels/steve-jobs-accepting-vollum-award-feature-panel.jpg');
+            background-position: center top;
+            background-size: cover;
+            filter: blur(5px);
+            transform: scale(1.05); /* Prevents white edges from blur */
+            z-index: 0;
+            "></div>
+            
+            <!-- Vignette Overlay -->
+            <div style="
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.9) 100%);
+            z-index: 1;
+            "></div>
+
+            <!-- Content -->
+            <div class="quote-container" style="position: relative; z-index: 2; display: flex; flex-direction: column; align-items: center; gap: 2rem;">
+            <blockquote class="reveal">
+                "Stay Hungry. Stay Foolish."
+            </blockquote>
+            <blockquote class="reveal">
+                "Innovation distinguishes between a leader and a follower"
+            </blockquote>
+            </div>
+        </section>
+
+    <section id="apple-i" class="content-section dark-bg">
+        <div class="container">
+            <h2 class="section-title reveal">The Method</h2>
+            <div class="grid-layout">
+                <div class="grid-item reveal">
+                    <h4>Uncompromising</h4>
+                    <p>Jobs would ask for the impossible, and push his team to the absolute limits. He wouldn't ever take "no" for an answer, and he always got his way.</p>
+                </div>
+                <div class="grid-item reveal delay-1">
+                    <h4>Design First</h4>
+                    <p>Designing is essential, and it wasn't just how it looked. It was how it worked. The inside of the machine had to be as beautiful as the outside.</p>
+                </div>
+                <div class="grid-item reveal delay-2">
+                    <h4>Integration</h4>
+                    <p>Hardware and software working together in perfect harmony. A closed garden, but a beautiful one.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="next-pixar" class="split-section reverse">
+        <div class="image-half reveal-right" style="background-image: url('https://images.unsplash.com/photo-1505685296765-3a2736de412f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80');">
+            <!-- Placeholder for Pixar/Animation concept -->
+        </div>
+        <div class="text-half reveal-left">
+            <h3>The Wilderness Years</h3>
+            <p>
+                After he was kicked from the company that he started, he didn't give up. He founded NeXT, creating the computer that would birth the World Wide Web. 
+                He bought Pixar, transforming it from a hardware company into the greatest storytelling studio in the world. 
+                Toy Story proved that technology could have a soul.
+            </p>
+        </div>
+    </section>
+
+    <section id="return" class="content-section">
+        <div class="container centered">
+            <h2 class="section-title reveal">The Return</h2>
+            <p class="text-content reveal">
+                The year is 1997. Apple was 90 days from bankruptcy. Steve Jobs returned as CEO. 
+                He slashed the product line. He drew a grid. Desktop, Portable. Consumer, Pro. 
+                Then came the iMac. The iPod. The iPhone. The iPad.
+            </p>
+        </div>
+    </section>
+    <section class="full-image-section reveal" style="position: relative; overflow: hidden;">
+        <!-- Background Image with Blur and Vignette -->
+        <div style="
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-image: url('https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit/wp-cms/uploads/2022/05/p-1-steve-jobs-lessons-tony-fadell-build-book-excerpt.jpg');
+        background-position: center;
+        background-size: cover;
+        filter: blur(5px);
+        transform: scale(1.05);
+        z-index: 0;
+        "></div>
+        
+        <!-- Vignette Overlay -->
+        <div style="
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: radial-gradient(circle, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.9) 100%);
+        z-index: 1;
+        "></div>
+
+        <div class="caption" style="position: relative; z-index: 2;">"Here’s to the crazy ones."</div>
+    </section>
+
+    <section id="legacy" class="content-section dark-bg">
+        <div class="container">
+            <h2 class="section-title reveal">The Legacy</h2>
+            <p class="text-content reveal">
+                Steve Jobs left behind a new philosphy after he revolutionized technology forever. That the people who are crazy enough to think they can change the world, are the ones who do. 
+            </p>
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>

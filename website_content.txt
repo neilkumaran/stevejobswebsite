@@ -1,0 +1,142 @@
+Steve Jobs Website Content - Submission Document
+
+---
+
+PAGE 1: HOME (index.html)
+
+[Hero Section]
+Title: Steve Jobs
+Subtitle: 1955 – 2011
+
+[Intro Section]
+Title: Intersection of Technology & Liberal Arts
+Content: He wasn't just a tech mogul. He was an artist who used technology as his canvas. Inspired by Walter Isaacson's biography, this page celebrates the man who wanted to put a "ding in the universe." His philosophy was simple: Focus. Simplicity. Perfection.
+
+[Section: The Garage]
+Content: It started in Los Altos. A partnership between the Wozniak wizardry and the Jobs vision. While Wozniak saw a circuit board, Jobs saw a personal computer for the masses. The Apple I was the spark, but the Apple II was the fire that ignited the industry.
+
+[Quote Section]
+Quote: "Stay Hungry. Stay Foolish."
+
+[Section: The Reality Distortion Field]
+Content:
+- Uncompromising: He demanded the impossible, and because he didn't accept "no" for an answer, his team often achieved it.
+- Design First: Design wasn't just how it looked. It was how it worked. The inside of the machine had to be as beautiful as the outside.
+- Integration: Hardware and software working together in perfect harmony. A closed garden, but a beautiful one.
+
+[Section: The Wilderness Years]
+Content: Ousted from the company he founded, he didn't give up. He founded NeXT, creating the computer that would birth the World Wide Web. He bought Pixar, transforming it from a hardware company into the greatest storytelling studio in the world. Toy Story proved that technology could have a soul.
+
+[Section: The Return]
+Content: 1997. Apple was 90 days from bankruptcy. He returned as iCEO. He slashed the product line. He drew a grid. Desktop, Portable. Consumer, Pro. Then came the iMac. The iPod. The iPhone. The iPad. He didn't just invent products; he reinvented industries.
+
+[Section: The Legacy]
+Content: Steve Jobs left behind more than just devices. He left a philosophy. That the people who are crazy enough to think they can change the world, are the ones who do.
+
+---
+
+PAGE 2: BIOGRAPHY (biography.html)
+
+[Hero Section]
+Title: The Journey
+Subtitle: From Garage to Global Icon
+
+[Section: 1955 - 1976: The Beginning]
+Content: Born in San Francisco and adopted by Paul and Clara Jobs, Steve grew up in the heart of what would become Silicon Valley. Isaacson details how his father, a mechanic, taught him how to work with his hands, emphasizing the importance of craftsmanship—even for the parts no one would see. "When you're a carpenter making a beautiful chest of drawers, you're not going to use a piece of plywood on the back, even though it faces the wall and nobody will ever see it," Paul Jobs told him. This lesson became the bedrock of Steve's design philosophy.
+
+He dropped out of Reed College after one semester but stayed on campus to take classes that interested him, including calligraphy. This seemingly random choice was pivotal. As Isaacson notes, "If I had never dropped in on that single course in college, the Mac would have never had multiple typefaces or proportionally spaced fonts." It was a prime example of Jobs's ability to connect the humanities with technology.
+
+[Section: 1976 - 1985: The Rise and Fall]
+Content: At 21, he founded Apple Computer in his parents' garage with Steve Wozniak. The dynamic between the two Steves is a central theme in the book: Wozniak was the gentle engineering genius, while Jobs was the visionary marketer with the drive to productize Wozniak's inventions.
+
+The Apple II made them millionaires, but the Macintosh made them legends. However, Isaacson does not shy away from Jobs's volatility during this period. His "Reality Distortion Field" pushed people to do the impossible, but his abrasive management style led to a power struggle with CEO John Sculley. In 1985, the founder was ousted from his own company—a moment Isaacson frames as a necessary tragedy for his eventual maturity.
+
+[Section: 1985 - 1997: The Wilderness]
+Content: "Getting fired from Apple was the best thing that could have ever happened to me. The heaviness of being successful was replaced by the lightness of being a beginner again."
+
+He started NeXT, a computer company for higher education. He bought The Graphics Group from Lucasfilm, which became Pixar. These years were crucial. NeXT's operating system would eventually become macOS, and Pixar would revolutionize animation.
+
+[Section: 1997 - 2011: The Resurrection]
+Content: Apple bought NeXT, bringing Jobs back. He found a company in disarray. He focused. He simplified. He launched the "Think Different" campaign. Then came the hit parade: iMac, iPod, iTunes Store, iPhone, iPad. He turned Apple into the most valuable company in the world.
+
+---
+
+PAGE 3: INNOVATIONS (products.html)
+
+[Hero Section]
+Title: Innovations
+Subtitle: Tools for the Mind
+
+[Grid Content]
+- Macintosh (1984): The computer for the rest of us. It introduced the graphical user interface and mouse to the masses. It wasn't just a machine; it was a friendly face.
+- iPod (2001): 1,000 songs in your pocket. It changed the music industry forever. The click wheel was a masterpiece of interface design.
+- iPhone (2007): An iPod, a phone, and an internet communicator. It reinvented the phone and ushered in the era of the smartphone and the App Store.
+- iPad (2010): The post-PC device. It created a new category between the smartphone and the laptop. It was a magical sheet of glass.
+- Pixar: Not a device, but a revolution in storytelling. Toy Story, Finding Nemo, The Incredibles. Technology meeting art.
+- Apple Stores: The Genius Bar. The glass staircases. He reimagined retail as a place to experience products, not just buy them.
+
+---
+
+PAGE 4: PHILOSOPHY (philosophy.html)
+
+[Hero Section]
+Title: Think Different
+Subtitle: The Core Values
+
+[Section: Simplicity is the Ultimate Sophistication]
+Content: For Jobs, simplicity wasn't just about minimalism or a visual aesthetic. It was about conquering complexity. Isaacson describes how Jobs was influenced by the Bauhaus movement, which favored clean lines and functional design. But Jobs took it further. He believed that to make something simple, you have to understand the underlying challenges deeply. "It takes a lot of hard work," Jobs said, "to make something simple, to truly understand the underlying challenges and come up with elegant solutions."
+
+This philosophy extended to his "End-to-End" control strategy. He believed that for a computer to be truly great, the hardware and software had to work together seamlessly. While competitors like Microsoft licensed their software to run on any hardware, Jobs insisted on a closed ecosystem. The biography illustrates how this control freak tendency, while criticized by many, was the key to Apple's ability to deliver a superior user experience.
+
+[Grid Content]
+- Focus: Deciding what not to do is as important as deciding what to do. He famously slashed Apple's product line to just four quadrants: Consumer/Pro, Desktop/Portable. This focus saved the company.
+- Impute: People judge a book by its cover. The unboxing experience, the packaging, the feel of the device—it all signals quality. Jobs learned this from Mike Markkula: everything signals.
+- Push for Perfection: He would delay a product launch if a screw inside the chassis wasn't beautiful. He cared about the details no one would see, a lesson from his father's carpentry.
+- End-to-End Integration: Unlike Microsoft or Google, Jobs believed in the "whole widget." Hardware, software, and services must work together seamlessly. This control allowed for the "magical" user experience Apple is known for.
+- Don't Ask the Customer: "It's not the customer's job to know what they want." Jobs believed in intuition over market research. He quoted Henry Ford: "If I had asked people what they wanted, they would have said faster horses."
+- Stay Hungry, Stay Foolish: The mantra from the Whole Earth Catalog that guided his life. It meant keeping a beginner's mind, taking risks, and never becoming complacent with success.
+
+---
+
+PAGE 5: THE BOOK (book.html)
+
+[Hero Section]
+Title: The Biography
+Subtitle: Walter Isaacson's Definitive Account
+
+[Section: An Unfiltered Look]
+Content: When Steve Jobs approached Walter Isaacson to write his biography, he made a promise: he would not read the book before it was published. He wanted an honest account, warts and all. The result is a masterpiece of journalistic storytelling that doesn't deify Jobs but humanizes him.
+
+Isaacson conducted over forty interviews with Jobs over two years, as well as interviews with more than a hundred family members, friends, adversaries, competitors, and colleagues. This website serves as a companion to that work, visualizing the themes Isaacson so masterfully explored.
+
+[Section: The Reality Distortion Field]
+Content: One of the most compelling concepts Isaacson introduces is the "Reality Distortion Field"—a term coined by Bud Tribble at Apple. It described Jobs's ability to convince himself and others to believe almost anything with a mix of charm, charisma, bravado, hyperbole, marketing, appeasement, and persistence.
+
+The book argues that this wasn't just lying; it was a tool for bending reality. It allowed his team to accomplish the impossible because they didn't realize it was impossible. This website attempts to capture that distortion through its fluid animations and immersive design.
+
+[Section: Binary Worldview]
+Content: Isaacson highlights Jobs's binary classification of the world: people were either "enlightened" or "bozos"; products were either "insanely great" or "shit." This intensity drove Apple's excellence but also caused immense friction in his personal and professional life.
+
+Reading the biography, one understands that his perfectionism was a double-edged sword. It led to the iPhone, but it also led to him living in an unfurnished mansion because he couldn't decide on a sofa that was "perfect" enough.
+
+[Section: The Abandonment Factor]
+Content: A recurring psychological theme Isaacson explores is Jobs's adoption. Jobs vehemently rejected the notion that he was "abandoned," insisting his adoptive parents were his real parents 1,000%. Yet, Isaacson suggests that the knowledge of being given up created a deep-seated need for control.
+
+This need for control manifested in his products. He didn't just want to build a computer; he wanted to control the entire experience, from the hardware to the software to the packaging. The "closed garden" of Apple is, in many ways, a reflection of Jobs's psychological need to create a controlled, perfect environment where he could not be hurt or disappointed.
+
+---
+
+PAGE 6: SOURCES (citations.html)
+
+[Primary Source]
+Isaacson, Walter. Steve Jobs. Simon & Schuster, 2011.
+
+[Note]
+This website is a creative project based on the biography by Walter Isaacson. All factual information, quotes, and thematic elements regarding Steve Jobs's life, philosophy, and career are derived from this text. The site aims to visually represent the narrative arc and design principles described in the book.
+
+[Image Credits]
+All images used on this website are sourced from Unsplash, a platform for freely usable images.
+- Garage/Early Tech Concept: Photo by Blake Wisz on Unsplash
+- Abstract Technology: Photo by NASA on Unsplash
+- Minimalist Architecture: Photo by Simone Hutsch on Unsplash
+- Product Design Concepts: Photo by Christopher Burns on Unsplash
