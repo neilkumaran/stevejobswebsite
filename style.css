@@ -419,10 +419,77 @@ footer {
 
 /* Responsive */
 @media (max-width: 768px) {
-    .hero h1 { font-size: 3rem; }
-    .split-section { flex-direction: column; }
-    .split-section.reverse { flex-direction: column; }
-    .text-half { padding: 40px 20px; }
-    .section-title { font-size: 2rem; }
-    .nav-links { display: none; } /* Simple hide for mobile for now */
+    .navbar {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+        margin-top: 15px;
+        width: 100%;
+    }
+
+    .nav-links li a {
+        font-size: 0.85rem;
+        padding: 5px;
+    }
+
+    .hero h1 { 
+        font-size: 3rem; 
+    }
+    
+    .split-section { 
+        flex-direction: column; 
+        height: auto; /* Allow height to grow */
+    }
+    
+    .split-section.reverse { 
+        flex-direction: column; 
+        height: auto;
+    }
+    
+    .image-half {
+        min-height: 300px; /* Reduce height for mobile */
+        width: 100%;
+    }
+
+    .text-half { 
+        padding: 40px 20px; 
+        width: 100%;
+    }
+    
+    .section-title { 
+        font-size: 2rem; 
+    }
+
+    blockquote {
+        font-size: 1.8rem; /* Smaller quote size */
+        padding: 0 10px;
+    }
+
+    .full-image-section {
+        height: 50vh; /* Smaller full image section */
+    }
+
+    .caption {
+        font-size: 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+    
+    .subtitle {
+        font-size: 1.2rem;
+    }
+
+    .nav-links {
+        gap: 10px;
+    }
 }
